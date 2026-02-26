@@ -1,0 +1,93 @@
+cd beauty_chatbot
+
+# Initialize git repository
+git init
+
+# Create a .gitignore file
+cat > .gitignore << EOL
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.mason/
+.dart_tool/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code related
+.vscode/
+*.code-workspace
+
+# Flutter/Dart/Pub related
+**/doc/api/
+.dartdoc/
+.dart_tool/
+.packages
+build/
+pubspec.lock
+**/generated_plugin_registrant.dart
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio related
+/android/.gradle
+/android/app/build
+/android/local.properties
+/android/key.properties
+
+# iOS related
+/ios/.generated/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/engine-cmakelists.txt
+/ios/ServiceDefinitions.json
+/ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS related
+/macos/Flutter/GeneratedPluginRegistrant.swift
+/macos/Flutter/ephemeral
+
+# Windows related
+/windows/flutter/generated_plugin_registrant.cc
+/windows/flutter/generated_plugins.cmake
+/windows/runner/flutter_window.cpp
+/windows/runner/main.cpp
+/windows/runner/run_loop.cpp
+/windows/runner/utils.cpp
+/windows/runner/runner.exe
+/windows/runner/runner.exp
+/windows/runner/runner.lib
+/windows/runner/runner.obj.dir
+
+# Linux related
+/linux/flutter/generated_plugin_registrant.cc
+/linux/flutter/generated_plugins.cmake
+
+# Web related
+/web/index.html
+/web/icons/Icon-192.png
+/web/icons/Icon-512.png
+/web/manifest.json
+EOL
+
+# Add all files
+git add .
+
+# Create first commit
+git commit -m "Initial commit: Beauty Chatbot Flutter package"
